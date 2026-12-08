@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://luizfwebdesign.pages.dev/sitemap.xml
+Sitemap: https://luizf-websites.pages.dev/sitemap.xml
